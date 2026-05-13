@@ -1,10 +1,24 @@
 # Transcendence
 
-> This project has been created as part of the **42 curriculum** by [dpadenko], [mmasarov], [bvalerii] and [dcingoz].
-
 > A modern, full-stack social platform built as the **ft_transcendence** capstone project at **42 Vienna**.
 
-Transcendence is a private social application that brings together authentication, profiles, posts, comments, likes, friend management, file uploads, notifications, and real-time chat under a single, coherent product. The repository is split into a strongly-typed React frontend and a layered .NET backend, glued together by an OpenAPI-driven contract.
+This project was created as part of the **42 curriculum** by [dpadenko], [mmasarov], [bvalerii], and [dcingoz].
+
+Transcendence is a private social application that brings together authentication, profiles, posts, comments, likes, friend management, file uploads, notifications, and real-time chat under a single, coherent product. The repository is split into a strongly-typed React frontend and a layered .NET backend, connected through an OpenAPI-driven contract.
+
+## My contribution
+
+This project was developed as a team project at 42 Vienna.
+
+My main contribution:
+- Contributed to backend development with C# / ASP.NET Core
+- Implemented and integrated real-time chat features with SignalR
+- Made chat-related frontend adjustments and integration fixes
+- Worked on API integration between the frontend and backend
+- Debugged, tested, and improved application behavior
+- Collaborated with the team on architecture, code reviews, and project delivery
+
+Original team repository: https://github.com/denniscingoz/transcendence
 
 ---
 
