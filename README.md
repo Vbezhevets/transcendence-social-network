@@ -64,7 +64,7 @@ Original team repository: https://github.com/denniscingoz/transcendence
 |---|---|---|---|
 | **Deniz** | **Product Owner (PO) & Project Manager (PM)** | [@denniscingoz](https://github.com/denniscingoz) | Vision, scope, acceptance criteria, design, planning, coordination, delivery |
 | **Daria** | **Tech Lead** | [@grignetta](https://github.com/grignetta) | Architecture, code review, technical direction, database |
-| **Valeriy** | **Backend Developer** | [@Vbezhevets](https://github.com/Vbezhevets) | Realtime features with SignalR |
+| **Valerii** | **Backend Developer** | [@Vbezhevets](https://github.com/Vbezhevets) | Realtime features with SignalR |
 | **Michaelaela** | **Frontend Developer** | [@Michaelaela811](https://github.com/Michaelaela811) | Frontend application |
 
 > _Roles were assigned at kickoff and remained stable through the project. All members contributed to code, and everyone tested the system and fixed bugs across the codebase; the role headings indicate primary responsibility, not exclusive ownership._
@@ -173,7 +173,7 @@ We selected **4 Major** and **6 Minor** modules for a total of **8 module-credit
 | **Design system** | Reusable UI components (Modal, BottomNav, Field, LanguageDropdown, UploadProgressOverlay, ProtectedPostThumb, …) | Michaela | — | ✅ |
 | | Shared CSS utilities (`.btn-*`, `.input`, `.card`, `.panel`, `.divider`, `.message-*`) | Michaela | — | ✅ |
 | **Infra** | Docker Compose (db + api + nginx) | — | Daria | ✅ |
-| | Nginx reverse proxy + WebSocket upgrade | — | Daria, Valeriy | ✅ |
+| | Nginx reverse proxy + WebSocket upgrade | — | Daria, Valerii | ✅ |
 | | Local TLS certs (self-signed) | — | Daria | ✅ |
 | | DB backup / restore scripts | — | Daria | ✅ |
 | | EF Core migrations applied on startup | — | Daria | ✅ |
